@@ -21,7 +21,7 @@ test('le parcours est publiable', () => {
 });
 
 test('les mêmes 4 commandes partout : l’IA n’est apprise qu’une fois', () => {
-  for (const e of paquet.exercices) assert.deepEqual(e.camera.etiquettes, ['Avancer', 'Reculer', 'Gauche', 'Droite'], e.numero);
+  for (const e of paquet.exercices) assert.deepEqual(e.camera.etiquettes, ['Avancer', 'Reculer', 'Gauche', 'Droite'], e.numero); // les départs ; le bonus en ajoute
   for (const e of paquet.exercices) assert.equal(e.blocsDepart, null, e.numero);
 });
 
@@ -39,6 +39,14 @@ test('tous les exercices sont ouverts dès le départ, dans l’ordre qu’on ve
   // Sans le réglage, le 2e exercice attend le 1er (le comportement des autres parcours ne change pas).
   const ferme = Object.assign({}, paquet, { exercicesOuverts: false });
   assert.equal(S.etat(d, ferme, 'cp-02'), 'verrouille');
+});
+
+test('dernier exercice : l’équipe ajoute ses propres étiquettes après les 4 commandes', () => {
+  const e = paquet.exercices.find((x) => x.id === 'cp-04');
+  assert.equal(e.camera.etiquettesLibres, true);
+  assert.deepEqual(e.camera.etiquettes, ['Avancer', 'Reculer', 'Gauche', 'Droite']);
+  for (const id of ['cp-01', 'cp-02', 'cp-03']) assert.ok(!paquet.exercices.find((x) => x.id === id).camera.etiquettesLibres, id);
+  for (const b of ['repeter_n', 'mbot_deplacer_pendant', 'mbot_note', 'mbot_led']) assert.ok(e.blocsAutorises.includes(b), b);
 });
 
 test('entraînement et bonus en direct', () => {

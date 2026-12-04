@@ -518,6 +518,7 @@ Parcours `course-portes` (niveau 3e, 4 exercices) et page de la course `site/cou
 | 35.2 | Apprendre 4 objets au choix (main, feuille, figurine…) + Rien, 10 photos chacun | Les photos restent pour les exercices 2 à 4 (apprises une seule fois) | |
 | 35.3 | (1.1.0) Liste des exercices dès la première ouverture ; ouvrir l'exercice 3 sans faire 1 et 2 | Les 4 exercices sont ouverts (aucun cadenas) ; chacun a « J'ai terminé », pas de « Vérifier » | |
 | 35.3b | Exercice 2 au simulateur, curseur de la caméra sur chaque commande | Le dessin du mBot s'affiche (roues, LED) et suit les commandes ; aucune erreur | |
+| 35.3c | (1.2.0) Exercice 4 : « Nouvelle étiquette » Turbo, 10 photos ; bloc caméra → « Turbo » : avancer à 100 % | Turbo apparaît après les 4 commandes (n° 5) et dans le menu des blocs ; l'exercice 2 garde ses 4 commandes et leurs photos | |
 | 35.4 | Exercice 3 en direct par la clé 2.4G, pilote dos à la piste | Le mBot obéit à la caméra sans fil ; il s'arrête quand l'objet sort de l'image | |
 | 35.5 | Ouvrir `site/course.html`, « Démonstration », 2 pistes, « Proposer un format » pour 40 min | Le format et la durée estimée s'affichent ; « Lancer la course » | |
 | 35.6 | Un départ : Espace = top départ, + portes, + malus, touche 1 = arrivée piste 1, « Abandon » piste 2 | Chronos au dixième ; « Arrivé » en vert avec ✓, « Pas arrivé · n portes » en ambre | |

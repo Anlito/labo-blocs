@@ -1,11 +1,11 @@
-// Parcours « La course aux portes (mBot + caméra) », version 1.1.0 (Labo Blocs).
+// Parcours « La course aux portes (mBot + caméra) », version 1.2.0 (Labo Blocs).
 // Ce fichier est écrit par « Mettre à jour les exercices » (outil du professeur) : ne pas le modifier à la main.
 definirParcours({
   "format": "labo-blocs/parcours",
   "version": 1,
   "id": "course-portes",
   "titre": "La course aux portes (mBot + caméra)",
-  "versionParcours": "1.1.0",
+  "versionParcours": "1.2.0",
   "date": "2026-12-04",
   "niveaux": [
     "3"
@@ -237,14 +237,14 @@ definirParcours({
     {
       "id": "cp-04",
       "numero": "4",
-      "titre": "Bonus · Seulement si l’IA est sûre",
+      "titre": "Bonus · Personnalisez votre course",
       "defi": false,
       "libre": true,
       "modes": [
         "simulateur",
         "direct"
       ],
-      "consigne": "Pour les équipes rapides, quand vous voulez : le mBot obéit seulement quand l’IA est sûre d’elle (bloc « certitude »). Sinon, il s’arrête.\nEn plus, la LED du mBot change de couleur selon la commande, et une note sonne quand il recule.\nQuand votre mBot obéit sans se tromper, cliquez sur « J’ai terminé ».",
+      "consigne": "Pour les équipes rapides, quand vous voulez : inventez vos propres commandes ! Dans le panneau « Caméra et IA », cliquez sur « Nouvelle étiquette » et créez jusqu’à 4 étiquettes à vous : Turbo (accélération), Danse de la victoire, Klaxon, Feu d’artifice de LED… Montrez à la caméra ce que vous voulez pour chacune et prenez au moins 10 photos.\nProgrammez ce que fait le mBot pour chaque nouvelle étiquette : aller plus vite, tourner sur lui-même, jouer une mélodie, changer de couleur…\nGardez les 4 commandes Avancer, Reculer, Gauche, Droite (sans les renommer) pour la course. Pour aller plus loin : le mBot n’obéit que si l’IA est sûre d’elle (bloc « certitude »).\nQuand votre course personnalisée marche, cliquez sur « J’ai terminé ».",
       "composants": [],
       "camera": {
         "etiquettes": [
@@ -252,7 +252,8 @@ definirParcours({
           "Reculer",
           "Gauche",
           "Droite"
-        ]
+        ],
+        "etiquettesLibres": true
       },
       "blocsAutorises": [
         "quand_camera",
@@ -262,7 +263,10 @@ definirParcours({
         "logique",
         "si_alors",
         "si_sinon",
+        "repeter_n",
+        "attendre",
         "mbot_deplacer",
+        "mbot_deplacer_pendant",
         "mbot_moteur",
         "mbot_arreter",
         "mbot_led",
@@ -271,8 +275,8 @@ definirParcours({
       "blocsDepart": null,
       "scenarios": [],
       "indices": [
-        "La certitude est un nombre de 0 à 100 : à partir de combien l’IA est-elle assez sûre ?",
-        "Un « si » avec « certitude > … » autour de tout le programme de l’exercice 2."
+        "Une nouvelle étiquette = un nouveau numéro dans le menu des blocs « caméra » : 5, 6… Un « si » de plus dans votre programme pour chacune.",
+        "Une danse : « répéter 4 fois » avec « tourner à gauche pendant … s », puis « tourner à droite pendant … s », et des notes ou des couleurs entre les deux."
       ],
       "solutionReference": {
         "demarrage": [],
