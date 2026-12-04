@@ -1,12 +1,12 @@
-// Parcours « La course aux portes (mBot + caméra) », version 1.0.0 (Labo Blocs).
+// Parcours « La course aux portes (mBot + caméra) », version 1.1.0 (Labo Blocs).
 // Ce fichier est écrit par « Mettre à jour les exercices » (outil du professeur) : ne pas le modifier à la main.
 definirParcours({
   "format": "labo-blocs/parcours",
   "version": 1,
   "id": "course-portes",
   "titre": "La course aux portes (mBot + caméra)",
-  "versionParcours": "1.0.0",
-  "date": "2026-11-23",
+  "versionParcours": "1.1.0",
+  "date": "2026-12-04",
   "niveaux": [
     "3"
   ],
@@ -17,6 +17,7 @@ definirParcours({
     "direct"
   ],
   "boutonsVersMasse": true,
+  "exercicesOuverts": true,
   "parametres": {},
   "fiches": {},
   "lexique": [],
@@ -26,7 +27,7 @@ definirParcours({
       "numero": "1",
       "titre": "Avancer, puis s’arrêter",
       "defi": false,
-      "consigne": "Choisissez ce que vous allez montrer à la caméra pour chaque commande : un geste de la main, une feuille de couleur, un personnage, un objet… C’est votre choix !\nPanneau « Caméra et IA » : prenez au moins 10 photos pour chaque commande, et 10 photos de « Rien » (la caméra sans rien devant).\nQuand la caméra reconnaît « Avancer », le mBot avance à la vitesse 40 %. Quand elle ne le reconnaît plus, il s’arrête.",
+      "consigne": "Choisissez ce que vous allez montrer à la caméra pour chaque commande : un geste de la main, une feuille de couleur, un personnage, un objet… C’est votre choix !\nPanneau « Caméra et IA » : prenez au moins 10 photos pour chaque commande, et 10 photos de « Rien » (la caméra sans rien devant).\nQuand la caméra reconnaît « Avancer », le mBot avance à la vitesse 40 %. Quand elle ne le reconnaît plus, il s’arrête.\nQuand votre mBot avance et s’arrête comme vous voulez, cliquez sur « J’ai terminé ».",
       "composants": [],
       "camera": {
         "etiquettes": [
@@ -42,41 +43,7 @@ definirParcours({
         "mbot_arreter"
       ],
       "blocsDepart": null,
-      "scenarios": [
-        {
-          "nom": "Avancer puis s’arrêter",
-          "etapes": [
-            {
-              "verifier": {
-                "moteur gauche": 0,
-                "moteur droit": 0
-              }
-            },
-            {
-              "regler": {
-                "camera": 1
-              }
-            },
-            {
-              "verifier": {
-                "moteur gauche": 40,
-                "moteur droit": 40
-              }
-            },
-            {
-              "regler": {
-                "camera": 0
-              }
-            },
-            {
-              "verifier": {
-                "moteur gauche": 0,
-                "moteur droit": 0
-              }
-            }
-          ]
-        }
-      ],
+      "scenarios": [],
       "indices": [
         "Deux événements : quand la caméra reconnaît « Avancer », et quand elle ne le reconnaît plus.",
         "Blocs : deux « quand la caméra … », l’un avec « avancer à la vitesse … », l’autre avec « arrêter les moteurs »."
@@ -117,14 +84,15 @@ definirParcours({
           }
         ]
       },
-      "competence": "C9"
+      "competence": "C9",
+      "libre": true
     },
     {
       "id": "cp-02",
       "numero": "2",
       "titre": "Les quatre commandes",
       "defi": false,
-      "consigne": "Le mBot obéit aux quatre commandes, toujours à la vitesse 40 % : Avancer, Reculer, tourner à Gauche, tourner à Droite.\nQuand la caméra ne reconnaît rien, le mBot s’arrête : c’est la sécurité si l’objet sort de l’image.",
+      "consigne": "Le mBot obéit aux quatre commandes, toujours à la vitesse 40 % : Avancer, Reculer, tourner à Gauche, tourner à Droite.\nQuand la caméra ne reconnaît rien, le mBot s’arrête : c’est la sécurité si l’objet sort de l’image.\nQuand votre mBot obéit à vos commandes, cliquez sur « J’ai terminé ».",
       "composants": [],
       "camera": {
         "etiquettes": [
@@ -143,68 +111,7 @@ definirParcours({
         "mbot_arreter"
       ],
       "blocsDepart": null,
-      "scenarios": [
-        {
-          "nom": "Les quatre commandes, puis rien",
-          "etapes": [
-            {
-              "regler": {
-                "camera": 1
-              }
-            },
-            {
-              "verifier": {
-                "moteur gauche": 40,
-                "moteur droit": 40
-              }
-            },
-            {
-              "regler": {
-                "camera": 2
-              }
-            },
-            {
-              "verifier": {
-                "moteur gauche": -40,
-                "moteur droit": -40
-              }
-            },
-            {
-              "regler": {
-                "camera": 3
-              }
-            },
-            {
-              "verifier": {
-                "moteur gauche": -40,
-                "moteur droit": 40
-              }
-            },
-            {
-              "regler": {
-                "camera": 4
-              }
-            },
-            {
-              "verifier": {
-                "moteur gauche": 40,
-                "moteur droit": -40
-              }
-            },
-            {
-              "regler": {
-                "camera": 0
-              }
-            },
-            {
-              "verifier": {
-                "moteur gauche": 0,
-                "moteur droit": 0
-              }
-            }
-          ]
-        }
-      ],
+      "scenarios": [],
       "indices": [
         "Le mBot regarde sans arrêt ce que reconnaît la caméra. Une commande reconnue = un mouvement ; rien = il s’arrête.",
         "Des « si … sinon » emboîtés : Avancer, sinon Reculer, sinon Gauche, sinon Droite, sinon arrêter les moteurs."
@@ -281,7 +188,8 @@ definirParcours({
           }
         ]
       },
-      "competence": "C9"
+      "competence": "C9",
+      "libre": true
     },
     {
       "id": "cp-03",
@@ -332,12 +240,11 @@ definirParcours({
       "titre": "Bonus · Seulement si l’IA est sûre",
       "defi": false,
       "libre": true,
-      "ouvertApres": "cp-02",
       "modes": [
         "simulateur",
         "direct"
       ],
-      "consigne": "Pour les équipes rapides : le mBot obéit seulement quand l’IA est sûre d’elle (bloc « certitude »). Sinon, il s’arrête.\nEn plus, la LED du mBot change de couleur selon la commande, et une note sonne quand il recule.\nQuand votre mBot obéit sans se tromper, cliquez sur « J’ai terminé ».",
+      "consigne": "Pour les équipes rapides, quand vous voulez : le mBot obéit seulement quand l’IA est sûre d’elle (bloc « certitude »). Sinon, il s’arrête.\nEn plus, la LED du mBot change de couleur selon la commande, et une note sonne quand il recule.\nQuand votre mBot obéit sans se tromper, cliquez sur « J’ai terminé ».",
       "composants": [],
       "camera": {
         "etiquettes": [

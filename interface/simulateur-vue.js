@@ -413,8 +413,8 @@
       '<rect x="46" y="34" width="68" height="48" rx="4" fill="#1C7286"/>' +
       roue(6, 'gauche') +
       roue(132, 'droite') +
-      led(62, 'gauche') +
-      led(98, 'droite') +
+      led(62, 'LED gauche') +
+      led(98, 'LED droite') +
       '<text x="80" y="66" text-anchor="middle" class="mbot-texte">mCore</text>' +
       '<rect x="66" y="92" width="28" height="8" rx="2" fill="#1F2A30"/>' +
       '</svg>' +

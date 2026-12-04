@@ -10,6 +10,7 @@
 //     listes données aux élèves ; « Créer une liste » dès qu'un bloc de liste est proposé), ouvertApres (id d'un exercice
 //     placé avant : celui-ci s'ouvre dès que cet exercice est réussi, sans attendre les précédents), … } ],
 //     fiches, lexique, buzzerEtatBas (facultatif : module buzzer qui sonne quand sa broche est à 0 V),
+//     exercicesOuverts (facultatif : tous les exercices ouverts dès le départ, sans réussir le précédent),
 //     classes (facultatif : classes proposées aux élèves), niveaux (facultatif : parcours d'un niveau,
 //     ex. ['5'] : seules les classes de 5e du collège sont proposées), cheminSauvegarde (facultatif : dossier de
 //     l'équipe, ex. ['{classe}', 'COMMUN', 'TECHNOLOGIE', 'ROBOT', '{equipe}']) }

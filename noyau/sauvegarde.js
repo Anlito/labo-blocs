@@ -226,8 +226,10 @@
   // Déblocage : un exercice s'ouvre quand le précédent est réussi. Un défi est facultatif : l'exercice qui le suit
   // ne dépend que du dernier exercice qui n'est pas un défi. « ouvertApres » : l'exercice s'ouvre dès que l'exercice
   // désigné (placé avant lui) est réussi, ex. des défis à faire dans l'ordre qu'on veut une fois les exercices finis.
+  // « exercicesOuverts » (réglage du parcours) : tous les exercices sont ouverts, dans l'ordre qu'on veut.
   function estDebloque(d, paquet, id, options) {
     if (options && options.toutDebloquer) return true;
+    if (paquet.exercicesOuverts && paquet.exercices.some((e) => e.id === id)) return true;
     const liste = paquet.exercices;
     const i = liste.findIndex((e) => e.id === id);
     if (i <= 0) return i === 0;
