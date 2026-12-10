@@ -20,3 +20,9 @@
 - Ne rien supposer sur le matériel : demander à Thomas.
 - Tests `node:test` du moteur à chaque jalon ; recette manuelle dans `RECETTE.md`.
 - S'arrêter après chaque jalon pour une recette avec Thomas.
+
+## Priorités de Thomas (9/12/2026)
+- Labo Blocs est **au centre de tous les projets de programmation** : toute modification touche plusieurs projets (Labyrinthe, Simon, Distributeur, Théâtre, mBot, Escape Lab, Robot Rush).
+- Chantier prioritaire : **optimiser le côté élève**. Le plus pénible : **le manque de place**. Trop d'éléments à l'écran, et les écrans des salles sont petits (surtout à René Bernier).
+- Donc : écran d'exercice épuré (zone de blocs la plus grande possible, palette réduite au strict nécessaire, consigne courte en encadré repliable, panneaux secondaires masqués par défaut). Les écrans de René Bernier sont **presque carrés** (4:3 ou 5:4) : tester en 1024×768 et 1280×1024 en plus de 1366×768. Refonte de l'écran élève : plus tard, à la demande de Thomas.
+- Contexte à lire si besoin : `../_claude/prof-techno.md` (élèves qui lisent peu, programmation très simple), `../_claude/regles-code.md`, `../_claude/verification.md`.
